@@ -38,6 +38,23 @@
 <img src="images/kids-room-1%20(2).jpg" alt="Kids room" loading="lazy" width="800" height="800">
 <h2>Kids room</h2><p>Colour in one object instead of the walls, storage low enough to reach, and nothing that cannot be washed.</p></a></div>
 <p class="fine">Every item links to its product page on AliExpress. Some links are affiliate links; see the note at the foot of each page.</p>
+<p class="visitors" id="visitors" dir="rtl" lang="ar" hidden>&#1586;&#1608;&#1575;&#1585; &#1575;&#1604;&#1605;&#1608;&#1602;&#1593;: <span id="visitors-n"></span></p>
+<script>
+(function () {
+  var box = document.getElementById('visitors');
+  var out = document.getElementById('visitors-n');
+  if (!box || !out || !window.fetch) return;
+  fetch('https://roomedit.goatcounter.com/counter/TOTAL.json', {mode: 'cors', cache: 'no-store'})
+    .then(function (r) { if (!r.ok) throw new Error('http'); return r.json(); })
+    .then(function (d) {
+      var n = parseInt(d && d.count, 10);
+      if (!isFinite(n) || n < 0) return;
+      out.textContent = n.toLocaleString('ar-EG');
+      box.hidden = false;
+    })
+    .catch(function () {});
+})();
+</script>
 </div></main>
 <footer class="site"><div class="wrap">
 <p>Room Edit is an independent site. Some links on it are affiliate links: if you buy through them, we may earn a small commission at no extra cost to you. Prices and availability are set by the seller and can change.</p>
