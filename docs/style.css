@@ -36,6 +36,8 @@ li{margin:0 0 .5em}
 .price{margin:0 0 4px;font-variant-numeric:tabular-nums}
 .price .from{font-weight:600}
 .price .list{color:var(--muted);font-size:14px;margin-left:8px}
+.price .checked{color:var(--muted);font-size:12px;margin-left:10px}
+.opt{font-size:13px;color:var(--muted);margin:0 0 8px}
 .size{font-size:13px;color:var(--muted);margin:0 0 8px}
 .goto{font-size:14px;text-decoration:none;border-bottom:1px solid var(--oak);color:var(--oak)}
 .faq dt{font-weight:600;margin:14px 0 2px}
